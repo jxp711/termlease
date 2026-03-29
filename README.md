@@ -1,4 +1,5 @@
 # TermLease
+🚀 Live Demo: https://termlease.vercel.app/
 
 TermLease is a web app built for a hackathon for browsing and posting student sublets in Waterloo.
 
