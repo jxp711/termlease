@@ -1,0 +1,98 @@
+{
+  "name": "SubletListing",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Listing title"
+    },
+    "address": {
+      "type": "string",
+      "description": "Full address of the sublet"
+    },
+    "city": {
+      "type": "string",
+      "description": "City name",
+      "default": "Waterloo, ON"
+    },
+    "price": {
+      "type": "number",
+      "description": "Monthly rent price in CAD"
+    },
+    "term": {
+      "type": "string",
+      "enum": [
+        "Spring 2026",
+        "Winter 2026",
+        "Fall 2026",
+        "Spring 2027"
+      ],
+      "description": "Academic term for the sublet"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Sublet start date"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Sublet end date"
+    },
+    "description": {
+      "type": "string",
+      "description": "Additional details about the sublet"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of image URLs"
+    },
+    "bedrooms": {
+      "type": "number",
+      "description": "Number of bedrooms"
+    },
+    "bathrooms": {
+      "type": "number",
+      "description": "Number of bathrooms"
+    },
+    "furnished": {
+      "type": "boolean",
+      "description": "Whether the sublet is furnished"
+    },
+    "utilities_included": {
+      "type": "boolean",
+      "description": "Whether utilities are included"
+    },
+    "contact_email": {
+      "type": "string",
+      "description": "Contact email for the subletter"
+    },
+    "contact_name": {
+      "type": "string",
+      "description": "Name of the subletter"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "rented",
+        "expired"
+      ],
+      "default": "active",
+      "description": "Listing status"
+    }
+  },
+  "required": [
+    "title",
+    "address",
+    "price",
+    "term",
+    "start_date",
+    "end_date",
+    "contact_email",
+    "contact_name"
+  ]
+}
